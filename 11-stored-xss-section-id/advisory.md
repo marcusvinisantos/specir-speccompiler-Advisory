@@ -1,13 +1,13 @@
 # Security Advisory — Stored Cross-Site Scripting (XSS) via unescaped section `id` in `index.html` in SpecCompiler
 
-![CWE-79](https://img.shields.io/badge/CWE--79-555555?style=flat-square) ![STORED_XSS](https://img.shields.io/badge/STORED_XSS-orange?style=flat-square) ![Severity Medium](https://img.shields.io/badge/SEVERITY-Medium-orange?style=flat-square&labelColor=555555) ![Status Draft](https://img.shields.io/badge/STATUS-Draft%20%7C%20pending%20vendor%20contact-lightgrey?style=flat-square)
+![CWE-79](https://img.shields.io/badge/CWE--79-555555?style=flat-square) ![STORED_XSS](https://img.shields.io/badge/STORED_XSS-orange?style=flat-square) ![Severity Medium](https://img.shields.io/badge/SEVERITY-Medium-orange?style=flat-square&labelColor=555555) ![Status Reported](https://img.shields.io/badge/STATUS-Reported%2012--19--2026-blue?style=flat-square)
 
-> **Publication date:** [DD/MM/YYYY]
-> **Last updated:** [DD/MM/YYYY]
+> **Publication date:** 12/19/2026
+> **Last updated:** 12/19/2026
 > **Severity:** Medium
 > **CVSS:** 5.0 — `CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N`
 > **CWE:** CWE-79 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
-> **Status:** Draft — pending vendor contact; CVE not yet requested
+> **Status:** Draft — reported to the maintainer on 12/19/2026 (awaiting response); CVE request in progress at VulDB
 > **Affected versions:** v0.7 and earlier
 > **Vendor Resolved new version:** [to be confirmed]
 
@@ -373,8 +373,8 @@ grep -rnE 'id="doc-[^"]*"[^>]*<script|id="doc-[^"]*"[^>]*on[a-z]+=' build/www 2>
 
 | Date | Event |
 |------|-------|
-| [DD/MM/YYYY] | Vulnerability identified and reproduced in an isolated lab |
-| [DD/MM/YYYY] | First notification sent to the maintainer |
+| 12/19/2026 | Vulnerability identified and reproduced in an isolated lab |
+| 12/18/2026 | First notification sent to the maintainer |
 | [DD/MM/YYYY] | Acknowledgement received |
 | [DD/MM/YYYY] | Vulnerability validated |
 | [DD/MM/YYYY] | CVE requested |
@@ -386,7 +386,7 @@ grep -rnE 'id="doc-[^"]*"[^>]*<script|id="doc-[^"]*"[^>]*on[a-z]+=' build/www 2>
 
 - **Vendor:** SpecCompiler (SpecIR)
 - **Channel used:** [to be completed]
-- **Date of first notification:** [DD/MM/YYYY]
+- **Date of first notification:** 12/19/2026
 - **Response status:** [to be completed]
 - **Vendor position:** [to be completed]
 
@@ -408,7 +408,7 @@ The vulnerability was identified and reported by:
 
 | Version | Date | Description |
 |---------|------|-------------|
-| 1.0 | [DD/MM/YYYY] | Initial publication |
+| 1.0 | 12/19/2026 | Initial publication |
 
 ## 18. Legal notice
 
