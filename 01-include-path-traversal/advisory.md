@@ -1,6 +1,6 @@
 # Security Advisory — Path traversal / arbitrary file read via the `include` directive in SpecCompiler
 
-![CWE-22](https://img.shields.io/badge/CWE--22-555555?style=flat-square) ![PATH_TRAVERSAL](https://img.shields.io/badge/PATH_TRAVERSAL-orange?style=flat-square) ![Severity Medium](https://img.shields.io/badge/SEVERITY-Medium-orange?style=flat-square&labelColor=555555) ![Status Draft](https://img.shields.io/badge/STATUS-Draft%20%7C%20pending%20vendor%20contact-lightgrey?style=flat-square)
+![CWE-22](https://img.shields.io/badge/CWE--22-555555?style=flat-square) ![PATH_TRAVERSAL](https://img.shields.io/badge/PATH_TRAVERSAL-orange?style=flat-square) ![Severity Medium](https://img.shields.io/badge/SEVERITY-Medium-orange?style=flat-square&labelColor=555555) ![Status Reported](https://img.shields.io/badge/STATUS-Reported%2012--19--2026-blue?style=flat-square)
 
 > **Publication date:** 12/19/2026
 > **Last updated:** 12/19/2026
