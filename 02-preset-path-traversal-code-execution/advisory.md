@@ -1,13 +1,13 @@
 # Security Advisory — Arbitrary Lua code execution via `docx.preset` (loadfile path traversal) in SpecCompiler
 
-![CWE-22](https://img.shields.io/badge/CWE--22-555555?style=flat-square) ![CODE_EXECUTION](https://img.shields.io/badge/CODE_EXECUTION-red?style=flat-square) ![Severity High](https://img.shields.io/badge/SEVERITY-High-red?style=flat-square&labelColor=555555) ![Status Draft](https://img.shields.io/badge/STATUS-Draft%20%7C%20pending%20vendor%20contact-lightgrey?style=flat-square)
+![CWE-22](https://img.shields.io/badge/CWE--22-555555?style=flat-square) ![CODE_EXECUTION](https://img.shields.io/badge/CODE_EXECUTION-red?style=flat-square) ![Severity High](https://img.shields.io/badge/SEVERITY-High-red?style=flat-square&labelColor=555555) ![Status Reported](https://img.shields.io/badge/STATUS-Reported%2012--19--2026-blue?style=flat-square)
 
-> **Publication date:** [DD/MM/YYYY]
-> **Last updated:** [DD/MM/YYYY]
+> **Publication date:** 12/19/2026
+> **Last updated:** 12/19/2026
 > **Severity:** High
 > **CVSS:** 7.8 — `CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H`
 > **CWE:** CWE-22 — Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'); CWE-94 — Improper Control of Generation of Code ('Code Injection')
-> **Status:** Draft — pending vendor contact; CVE not yet requested
+> **Status:** Draft — reported to the maintainer on 19/12/2026 (awaiting response); CVE request in progress at VulDB
 > **Affected versions:** v0.7 and earlier
 > **Vendor Resolved new version:** [to be confirmed]
 
@@ -506,20 +506,20 @@ grep -rnE "models/.*/styles/.*/preset\.lua" logs/ 2>/dev/null | grep -E "\.\.|/"
 
 | Date | Event |
 |------|-------|
-| [DD/MM/YYYY] | Vulnerability identified and reproduced in an isolated lab |
-| [DD/MM/YYYY] | First notification sent to the maintainer |
+| 12/19/2026 | Vulnerability identified and reproduced in an isolated lab |
+| 12/19/2026 | First notification sent to the maintainer |
 | [DD/MM/YYYY] | Acknowledgement received |
 | [DD/MM/YYYY] | Vulnerability validated |
 | [DD/MM/YYYY] | CVE requested |
 | [DD/MM/YYYY] | Fix available |
 | [DD/MM/YYYY] | Advisory published |
-| [DD/MM/YYYY] | Last update |
+| 12/19/2026 | Last update |
 
 ## 14. Vendor communication
 
 - **Vendor:** SpecCompiler (SpecIR)
 - **Private channel attempted:** [GitHub "Report a vulnerability" (Security tab) / maintainer email] — [to be completed]
-- **Date of first notification:** [DD/MM/YYYY]
+- **Date of first notification:** 19/12/2026
 - **Proposed disclosure deadline:** [DD/MM/YYYY] (e.g. 90 days from first contact)
 - **Response status:** [to be completed]
 - **Vendor position:** [to be completed]
@@ -545,7 +545,7 @@ The vulnerability was identified and reported by:
 
 | Version | Date | Description |
 |---------|------|-------------|
-| 1.0 | [DD/MM/YYYY] | Initial publication |
+| 1.0 | 12/19/2026 | Initial publication |
 
 ## 18. Legal notice
 
