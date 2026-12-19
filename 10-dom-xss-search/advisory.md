@@ -1,13 +1,13 @@
 # Security Advisory — Client-side DOM XSS in the search UI (`search.js`) in SpecCompiler
 
-![CWE-79](https://img.shields.io/badge/CWE--79-555555?style=flat-square) ![DOM_XSS](https://img.shields.io/badge/DOM_XSS-orange?style=flat-square) ![Severity Medium](https://img.shields.io/badge/SEVERITY-Medium-orange?style=flat-square&labelColor=555555) ![Status Draft](https://img.shields.io/badge/STATUS-Draft%20%7C%20pending%20vendor%20contact-lightgrey?style=flat-square)
+![CWE-79](https://img.shields.io/badge/CWE--79-555555?style=flat-square) ![DOM_XSS](https://img.shields.io/badge/DOM_XSS-orange?style=flat-square) ![Severity Medium](https://img.shields.io/badge/SEVERITY-Medium-orange?style=flat-square&labelColor=555555) ![Status Reported](https://img.shields.io/badge/STATUS-Reported%2012--19--2026-blue?style=flat-square)
 
-> **Publication date:** [DD/MM/YYYY]
-> **Last updated:** [DD/MM/YYYY]
+> **Publication date:** 12/19/2026
+> **Last updated:** 12/19/2026
 > **Severity:** Medium
 > **CVSS:** 6.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N`
 > **CWE:** CWE-79 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
-> **Status:** Draft — pending vendor contact; CVE not yet requested
+> **Status:** Draft — reported to the maintainer on 12/19/2026 (awaiting response); CVE request in progress at VulDB
 > **Affected versions:** v0.7 and earlier
 > **Vendor Resolved new version:** [to be confirmed]
 
@@ -329,20 +329,20 @@ grep -rnE 'data-(doc|id)="[^"]*"[^ >]+on[a-z]+=' build/www 2>/dev/null
 
 | Date | Event |
 |------|-------|
-| [DD/MM/YYYY] | Vulnerability identified and reproduced in an isolated lab |
-| [DD/MM/YYYY] | First notification sent to the maintainer |
+| 12/19/2026 | Vulnerability identified and reproduced in an isolated lab |
+| 12/18/2026 | First notification sent to the maintainer |
 | [DD/MM/YYYY] | Acknowledgement received |
 | [DD/MM/YYYY] | Vulnerability validated |
 | [DD/MM/YYYY] | CVE requested |
 | [DD/MM/YYYY] | Fix available |
 | [DD/MM/YYYY] | Advisory published |
-| [DD/MM/YYYY] | Last update |
+| 12/19/2026 | Last update |
 
 ## 14. Vendor communication
 
 - **Vendor:** SpecCompiler (SpecIR)
-- **Channel used:** [to be completed]
-- **Date of first notification:** [DD/MM/YYYY]
+- **Channel used:** email
+- **Date of first notification:** 12/19/2026
 - **Response status:** [to be completed]
 - **Vendor position:** [to be completed]
 
@@ -364,7 +364,7 @@ The vulnerability was identified and reported by:
 
 | Version | Date | Description |
 |---------|------|-------------|
-| 1.0 | [DD/MM/YYYY] | Initial publication |
+| 1.0 | 12/19/2026 | Initial publication |
 
 ## 18. Legal notice
 
