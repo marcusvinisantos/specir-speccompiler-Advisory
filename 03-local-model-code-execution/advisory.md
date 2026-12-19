@@ -7,7 +7,7 @@
 > **Severity:** High
 > **CVSS:** 7.8 — `CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H`
 > **CWE:** CWE-94 — Improper Control of Generation of Code ('Code Injection'); CWE-706 — Use of Incorrectly-Resolved Name or Reference
-> **Status:** Draft — reported to the maintainer on 19/12/2026 (awaiting response); CVE request in progress at VulDB
+> **Status:** Draft — reported to the maintainer on 12/19/2026 (awaiting response); CVE request in progress at VulDB
 > **Affected versions:** v0.7 and earlier
 > **Vendor Resolved new version:** [to be confirmed]
 
